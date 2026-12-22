@@ -7,7 +7,7 @@ environment:
 dependencies:
   flutter:
     sdk: flutter
-  ffmpeg_kit_flutter_new: ^6.0.3
+  ffmpeg_kit_flutter_new: ^6.0.0
   video_player: ^2.9.2
   just_audio: ^0.9.42
   file_picker: ^8.1.2
