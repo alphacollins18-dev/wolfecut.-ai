@@ -34,3 +34,4 @@ jobs:
         with:
           name: WolfeCut-AI-APK
           path: build/app/outputs/flutter-apk/app-release.apk
+
