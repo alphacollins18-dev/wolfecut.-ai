@@ -20,6 +20,7 @@ jobs:
         run: |
           flutter create --platforms=android --org com.wolfecut --project-name wolfecut_ai .
           git checkout -- pubspec.yaml lib || true
+          echo 'configurations.all { exclude(group = "com.antonkarpenko", module = "ffmpeg-kit-min") }' >> android/app/build.gradle.kts
       - name: Install packages
         run: flutter pub get
       - name: Accept Android licenses
